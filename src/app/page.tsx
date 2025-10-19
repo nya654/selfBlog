@@ -1,103 +1,64 @@
 import Image from "next/image";
+import Header from "./components/header";
+import Link from "next/link";
+
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <>
+      <Header></Header>
+      <div className="min-h-screen pt-20 flex items-center space-x-4 bg-black">
+        <div className="ml-[20%]">
+          <span className="block animate-fade-in-up text-5xl opacity-0 text-white" style={{ animationDelay: '0.2s' }}>你好，我是</span>
+          <br></br>
+          <span className="block animate-fade-in-up text-9xl opacity-0 text-blue-500" style={{ animationDelay: '0.4s' }}>654ya</span>
+          <br></br>
+          <span className="block mt-4">
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '0.5s' }}>一</span>
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '0.6s' }}>名</span>
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '0.7s' }}>全</span>
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '0.8s' }}>栈</span>
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '0.9s' }}>开</span>
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '1s' }}>发</span>
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '1.1s' }}>工</span>
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '1.2s' }}>程</span>
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '1.3s' }}>师</span>
+            <span className="animate-fade-in text-6xl text-white opacity-0" style={{ animationDelay: '1.4s' }}>  。</span>
+          </span>
+          <br></br>
+          <span style={{ animationDelay: '1.6s' }} className="flex items-center flex-nowrap block opacity-0 animate-fade-in-up">
+              <span className="text-6xl text-white">喜欢</span>
+              <img src="/react.png" className="animate-fade-in w-10 h-10 opacity-0"></img>
+              <span className="text-6xl text-blue-500">React</span>
+              <span className="text-6xl text-white">、</span>
+              <img src="/icons8-python.svg" className="animate-fade-in w-10 h-10 opacity-0"></img>
+              <span className="text-6xl text-blue-700 ">Python</span>
+              <span className="text-6xl text-white ">和</span>
+              <img src="/icons8-java.svg" className="animate-fade-in w-10 h-10 opacity-0"></img>
+              <span className="text-6xl text-yellow-500 ">Java</span>
+              <span className="text-6xl text-white ml-12">\owo/ ~</span>
+          </span>
+          <span className="animate-fade-in-up text-2xl text-gray-500 mt-2 opacity-0 mt-2 block" style={{ animationDelay: '1.8s' }}>我在这个网站记录我的成长，努力成为一个更好的程序员！</span>
+          <div className="animate-fade-in-up flex mt-7 gap-4 opacity-0" style={{ animationDelay: '2.0s' }}>
+            <Link href="/blog">
+             <button className="border-gray-700 border-1 text-white rounded-3xl px-4 py-2">我的博客</button>
+            </Link>
+            <Link href="about">
+              <button className="border-gray-700 border-2 text-white rounded-3xl px-4 py-2">关于我</button>
+            </Link>
+            
+          </div>
+          <div className="flex mt-4 animate-fade-in-up opacity-0" style={{ animationDelay: '2.2s' }}>
+            <Link href="https://github.com/nya654" className="btn bg-black hover:bg-gray-800 text-black text-xl font-bold py-2 px-2 rounded">
+            <img src="/github-mark-white.svg" alt="Window" className="w-7 h-7 mr-2" />
+            </Link>
+            <Link href="https://space.bilibili.com/214711322?spm_id_from=333.1007.0.0" className="btn bg-black hover:bg-gray-800 text-black text-xl font-bold py-2 px-2 rounded" >
+              <img src="/bilibili-color-pink.svg" alt="Window" className="w-7 h-7 mr-2" />
+            </Link>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </div>
+    </>
+    
   );
 }
